@@ -21,7 +21,7 @@
 
 I am a Computer Science graduate interested in practical AI applications and LLM-powered systems. I enjoy exploring how software, intelligent automation, and business strategy can work together to create useful digital products.
 
-My work sits across technology applications and business-oriented environments. I am an incoming MSc student in Digital Transformation and Technology Innovation at City University of Hong Kong, starting in 2027.
+My work sits across technology applications and business-oriented environments. I am also a  MSc student in Digital Transformation and Technology Innovation at City University of Hong Kong.
 
 ## What I explore
 
