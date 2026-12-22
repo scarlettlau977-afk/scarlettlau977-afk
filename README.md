@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/289973638?v=4" alt="Scarlett Lau avatar" width="84" height="84" />
-
 <img src="assets/hero-midnight-blue.svg" alt="Scarlett Lau — Building at the intersection of AI and business" width="100%" />
 
 # Scarlett Lau
@@ -44,7 +42,9 @@ My work sits across technology applications and business-oriented environments. 
 | Shanghai Huazhiren | Technology and business-oriented work |
 | Shanghai Medisys | Technology and business-oriented work |
 
-## Selected projects<p>Live repository cards update automatically from GitHub as the repositories change.</p>
+## Selected projects
+
+<p>Live repository cards update automatically from GitHub as the repositories change.</p>
 
 <div align="center">
 <a href="https://github.com/scarlettlau977-afk/AURA-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=scarlettlau977-afk&repo=AURA-Agent&theme=transparent&bg_color=14243B&title_color=F8FAFC&text_color=CBD5E1&icon_color=60A5FA&border_color=26364D" alt="AURA-Agent repository card" /></a>
